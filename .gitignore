@@ -1,0 +1,11 @@
+node_modules
+.turbo
+.alchemy
+.env
+
+.DS_Store
+
+# Pulumi state files (local development only)
+data/pulumi-state/
+data/pulumi-backend/
+.pulumi/
